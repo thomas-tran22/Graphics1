@@ -769,26 +769,13 @@ CMakeFiles/ray.dir/ui/GraphicalUI.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/__chrono/literals.h \
   /Users/thomas/Desktop/Graphics\ 1/ray/ui/debuggingView.h \
   /opt/homebrew/include/FL/Fl_Gl_Window.H \
-  /opt/homebrew/include/FL/Fl_Window.H /opt/homebrew/include/FL/Fl.H \
-  /opt/homebrew/include/FL/fl_config.h \
-  /opt/homebrew/include/FL/Fl_Export.H \
-  /opt/homebrew/include/FL/platform_types.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/dirent.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/dirent.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ino_t.h \
-  /opt/homebrew/include/FL/fl_casts.H /opt/homebrew/include/FL/fl_utf8.h \
-  /opt/homebrew/include/FL/fl_types.h /opt/homebrew/include/FL/fl_attr.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/stat.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_blkcnt_t.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_blksize_t.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ino64_t.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_nlink_t.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_gid_t.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_s_ifmt.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_filesec_t.h \
-  /opt/homebrew/include/FL/Enumerations.H \
+  /opt/homebrew/include/FL/Fl_Window.H \
   /opt/homebrew/include/FL/Fl_Group.H \
   /opt/homebrew/include/FL/Fl_Widget.H \
+  /opt/homebrew/include/FL/Enumerations.H \
+  /opt/homebrew/include/FL/abi-version.h \
+  /opt/homebrew/include/FL/Fl_Export.H \
+  /opt/homebrew/include/FL/fl_types.h \
   /opt/homebrew/include/FL/Fl_Bitmap.H \
   /opt/homebrew/include/FL/Fl_Image.H /opt/homebrew/include/FL/fl_ask.H \
   /Users/thomas/Desktop/Graphics\ 1/ray/ui/../RayTracer.h \
@@ -889,9 +876,15 @@ CMakeFiles/ray.dir/ui/GraphicalUI.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_short.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_u_int.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_caddr_t.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_blkcnt_t.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_blksize_t.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_gid_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_in_addr_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_in_port_t.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ino_t.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_ino64_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_key_t.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_nlink_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_useconds_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_suseconds_t.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_fd_def.h \
@@ -1079,6 +1072,10 @@ CMakeFiles/ray.dir/ui/GraphicalUI.cpp.o: \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/ostream \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/c++/v1/bitset \
   /Users/thomas/Desktop/Graphics\ 1/ray/ui/GraphicalUI.h \
+  /opt/homebrew/include/FL/Fl.H /opt/homebrew/include/FL/fl_utf8.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/stat.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_s_ifmt.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/_types/_filesec_t.h \
   /opt/homebrew/include/FL/Fl_Button.H \
   /opt/homebrew/include/FL/Fl_Check_Button.H \
   /opt/homebrew/include/FL/Fl_Light_Button.H \
@@ -1087,7 +1084,6 @@ CMakeFiles/ray.dir/ui/GraphicalUI.cpp.o: \
   /opt/homebrew/include/FL/Fl_Choice.H \
   /opt/homebrew/include/FL/Fl_Menu_.H \
   /opt/homebrew/include/FL/Fl_Menu_Item.H \
-  /opt/homebrew/include/FL/Fl_Multi_Label.H \
   /opt/homebrew/include/FL/Fl_Menu_Button.H \
   /opt/homebrew/include/FL/Fl_Preferences.H \
   /opt/homebrew/include/FL/Fl_Tile.H \
@@ -1098,7 +1094,10 @@ CMakeFiles/ray.dir/ui/GraphicalUI.cpp.o: \
   /opt/homebrew/include/FL/Fl_Slider.H \
   /opt/homebrew/include/FL/Fl_Valuator.H \
   /opt/homebrew/include/FL/Fl_File_Icon.H \
-  /opt/homebrew/include/FL/filename.H /opt/homebrew/include/FL/Fl_Box.H \
+  /opt/homebrew/include/FL/filename.H \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/dirent.h \
+  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/dirent.h \
+  /opt/homebrew/include/FL/Fl_Box.H \
   /opt/homebrew/include/FL/Fl_File_Input.H \
   /opt/homebrew/include/FL/Fl_Input.H \
   /opt/homebrew/include/FL/Fl_Input_.H \

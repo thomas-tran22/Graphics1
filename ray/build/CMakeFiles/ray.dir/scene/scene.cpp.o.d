@@ -1040,12 +1040,9 @@ CMakeFiles/ray.dir/scene/scene.cpp.o: \
   /opt/homebrew/include/glm/integer.hpp \
   /opt/homebrew/include/glm/detail/func_integer.inl \
   /opt/homebrew/include/FL/gl.h /opt/homebrew/include/FL/Enumerations.H \
-  /opt/homebrew/include/FL/fl_config.h \
+  /opt/homebrew/include/FL/abi-version.h \
   /opt/homebrew/include/FL/Fl_Export.H \
-  /opt/homebrew/include/FL/fl_types.h /opt/homebrew/include/FL/fl_attr.h \
-  /opt/homebrew/include/FL/platform_types.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/dirent.h \
-  /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/usr/include/sys/dirent.h \
+  /opt/homebrew/include/FL/fl_types.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gl.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/gltypes.h \
   /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk/System/Library/Frameworks/OpenGL.framework/Headers/glext.h \
